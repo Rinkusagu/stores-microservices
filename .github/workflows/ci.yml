@@ -23,9 +23,10 @@ jobs:
       - name: Ruff
         run: ruff check apps
       - name: Pytest
-        working-directory: apps
         run: |
-          pytest -q catalog/tests orders/tests worker/tests
+          (cd apps/catalog && pytest -q tests)
+          (cd apps/orders && pytest -q tests)
+          (cd apps/worker && pytest -q tests)
 
   storefront:
     runs-on: ubuntu-latest

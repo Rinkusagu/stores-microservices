@@ -1,5 +1,4 @@
 import fakeredis
-
 from worker import fulfill, handle_message
 
 

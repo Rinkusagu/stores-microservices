@@ -7,7 +7,6 @@ from fastapi import FastAPI, HTTPException
 from opentelemetry.instrumentation.fastapi import FastAPIInstrumentor
 from opentelemetry.propagate import inject
 from pydantic import BaseModel, Field
-
 from telemetry import init_tracing
 
 init_tracing("orders")

@@ -1,6 +1,5 @@
 from fastapi import FastAPI, HTTPException
 from opentelemetry.instrumentation.fastapi import FastAPIInstrumentor
-
 from telemetry import init_tracing
 
 init_tracing("catalog")

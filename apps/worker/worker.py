@@ -7,7 +7,6 @@ from threading import Thread
 import redis
 from opentelemetry import trace
 from opentelemetry.propagate import extract
-
 from telemetry import init_tracing
 
 QUEUE_KEY = "orders:queue"
