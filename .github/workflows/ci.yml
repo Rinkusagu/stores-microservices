@@ -24,9 +24,9 @@ jobs:
         run: ruff check apps
       - name: Pytest
         run: |
-          (cd apps/catalog && pytest -q tests)
-          (cd apps/orders && pytest -q tests)
-          (cd apps/worker && pytest -q tests)
+          (cd apps/catalog && pytest -q)
+          (cd apps/orders && pytest -q)
+          (cd apps/worker && pytest -q)
 
   storefront:
     runs-on: ubuntu-latest
